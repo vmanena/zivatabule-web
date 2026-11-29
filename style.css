@@ -67,6 +67,23 @@
 .section-1>p:last-child>a:only-child:hover,.section-1>p:last-child>a:only-child:focus-visible{color:#0b5035;background:#e2f4e8}
 .hero p:nth-of-type(3) a:first-child:hover,.hero p:nth-of-type(3) a:first-child:focus-visible{color:#fff;background:#0d5138}
 
+.section-1 > p:last-child > a:only-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffdd00;
+  color: #111;
+}
+.section-1 > p:last-child > a:only-child:is(:hover, :focus-visible) {
+  background: #ffe761;
+  color: #111;
+}
+.section-1 > p:last-child > a:only-child > svg {
+  width: 1.125em;
+  height: 1.125em;
+  flex: none;
+}
+
 /* School and company support cards: understated icons, aligned CTAs */
 .content-section.section-2,.content-section.section-3{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(28px,3.2vw,42px)}
 .support-card-icon{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;margin-bottom:24px;border-radius:16px;background:#d6eadd;color:#155b43;border:1px solid #c7e2d1}
