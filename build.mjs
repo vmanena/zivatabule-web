@@ -43,6 +43,11 @@ async function renderPage(language) {
   const supporterGallery=language === 'cs' ? '<div class="supporter-logos" aria-label="Podporovatelé Živé tabule">'+supporterLogos.map(([file,name,url])=>
     `<a class="supporter-logo" href="${url}" target="_blank" rel="noopener noreferrer"><img src="/assets/supporters/${file}" alt="" loading="lazy"><span>${name}</span></a>`
   ).join('')+'</div>' : '';
+  const supportIndex = 1;
+  if (language !== 'uk') {
+    const coffeeIcon = icon('<path d="M3 8h14v5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8zm14 1h2a2.5 2.5 0 0 1 0 5h-2M2 21h18M7 3v2m5-2v2"/>');
+    chunks[supportIndex] = chunks[supportIndex].replace(/(<p><a href="[^"]+">)([^<]+)(<\/a><\/p>\s*)$/, '$1' + coffeeIcon + '<span>$2</span>$3');
+  }
   const sections=chunks.map((chunk,i)=>'<section class="content-section section-'+i+'">'+((language === 'cs' && (i===2||i===3))?'<div class="support-card-icon" aria-hidden="true" style="width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;overflow:hidden">'+cardIcon(i===2?'school':'company')+'</div>':'')+chunk+(i===4?supporterGallery:'')+'</section>');
   const languageDetection = international ? '<script src="/language-detection.js"></script>' : '';
   const values = { ...locale, alternates, languageDetection, links: languageLinks(language), CONTENT: hero+benefits+'<div class="content-sections">'+sections.join('')+'</div>' };
