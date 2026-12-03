@@ -161,9 +161,9 @@ const languageFlags = {
   sk: '<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0b4ea2" d="M0 13.3h60V40H0z"/><path fill="#ee1c25" d="M0 26.7h60V40H0z"/><path fill="#ee1c25" stroke="#fff" stroke-width="1.4" d="M11 10h17v13q0 8-8.5 13-8.5-5-8.5-13z"/><path stroke="#fff" stroke-width="2" d="M19.5 13v16m-4-11h8m-9 5h10"/><path fill="#0b4ea2" d="M12 27q3-4 5-1 2.5-5 5-1 3-3 5 2-2 5-7.5 8-5.5-3-7.5-8z"/>',
   de: '<path d="M0 0h60v40H0z"/><path fill="#d00" d="M0 13.3h60V40H0z"/><path fill="#ffce00" d="M0 26.7h60V40H0z"/>',
   en: '<path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l30 20m30 20L30 20M60 0 30 20M0 40l30-20"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="7" d="M30 0v40M0 20h60"/>',
-  mn: '<path fill="#c4272f" d="M0 0h60v40H0z"/><path fill="#015197" d="M20 0h20v40H20z"/><path fill="#ffd900" d="M5 10h10v20H5z"/>',
   uk: '<path fill="#0057b7" d="M0 0h60v40H0z"/><path fill="#ffd700" d="M0 20h60v20H0z"/>',
   pl: '<path fill="#fff" d="M0 0h60v40H0z"/><path fill="#dc143c" d="M0 20h60v20H0z"/>',
+  mn: '<path fill="#c4272f" d="M0 0h60v40H0z"/><path fill="#015197" d="M20 0h20v40H20z"/><path fill="#ffd900" d="M5 10h10v20H5z"/>',
 };
 
 export function languageLinks(language) {
